@@ -20,12 +20,12 @@
     .dashboard-title h1{
       font-size:55px;
       font-weight:bold;
-      color:#38bdf8;
+      color:blue;
       text-shadow:0 0 15px #38bdf8;
     }
 
     .dashboard-title p{
-      color:#cbd5e1;
+      color:white;
       margin-top:10px;
       font-size:18px;
     }
@@ -46,17 +46,17 @@
     }
 
     .load-btn{
-      background:#06b6d4;
+      background:aqua;
       color:white;
     }
 
     .hide-btn{
-      background:#ef4444;
+      background:maroon;
       color:white;
     }
 
     .show-btn{
-      background:#22c55e;
+      background:green;
       color:white;
     }
 
@@ -70,7 +70,7 @@
       text-align:center;
       font-size:22px;
       margin-bottom:20px;
-      color:#38bdf8;
+      color:aqua;
     }
 
     .user-card{
@@ -90,7 +90,7 @@
       position:absolute;
       width:150px;
       height:150px;
-      background:#38bdf8;
+      background:aqua;
       border-radius:50%;
       top:-60px;
       right:-60px;
@@ -106,7 +106,7 @@
       width:80px;
       height:80px;
       border-radius:50%;
-      background:#38bdf8;
+      background:aqua;
       display:flex;
       align-items:center;
       justify-content:center;
@@ -117,21 +117,21 @@
 
     .user-card h3{
       margin-bottom:15px;
-      color:#f8fafc;
+      color:whitesmoke;
     }
 
     .info{
       margin:8px 0;
-      color:#d1d5db;
+      color:whitesmoke;
     }
 
     .info i{
-      color:#38bdf8;
+      color:aqua;
       margin-right:10px;
     }
 
     footer{
       margin-top:50px;
       text-align:center;
-      color:#94a3b8;
+      color:grey;
     }
